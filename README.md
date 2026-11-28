@@ -2,7 +2,7 @@
 
 Portal informativo moderno desarrollado con **Node.js / Express**, **Vercel Serverless Functions**, **NewsData.io API**, síntesis de voz **Web Speech TTS** y soporte multi-idioma (`ES`, `EN`, `FR`).
 
-**Autor / Arquitecto:** Ing. Juancito Peña Vizcaíno (`@JuancitoDevV`)
+**Autor / Arquitecto:** Ing. Feliz Reyes
 
 ## Características principales
 - **Arquitectura híbrida:** Funciona tanto en servidor local (`node server.js`) como desplegado en Vercel sin cambios de código.
