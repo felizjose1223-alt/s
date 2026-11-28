@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1017"/>
+      <stop offset="100%" stop-color="#191e2b"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9c7519"/>
+      <stop offset="50%" stop-color="#f5dc8c"/>
+      <stop offset="100%" stop-color="#9c7519"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgGrad)"/>
+  <rect x="24" y="24" width="752" height="402" rx="12" fill="none" stroke="url(#goldLine)" stroke-width="1.5" opacity="0.55"/>
+  <circle cx="400" cy="195" r="46" fill="#12151e" stroke="url(#goldLine)" stroke-width="2"/>
+  <text x="400" y="211" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="44" fill="#e6c35c">A</text>
+  <text x="400" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="4" fill="#f3e5ab">AURUM NEWS</text>
+  <text x="400" y="310" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" letter-spacing="2" fill="#9ca3af">COBERTURA EDITORIAL INTERNACIONAL</text>
+</svg>

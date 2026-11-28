@@ -1,0 +1,27 @@
+{
+  "name": "portal-noticias-gold",
+  "version": "1.0.0",
+  "description": "AURUM NEWS - Portal de noticias editorial de alto nivel con soporte multi-idioma, voz TTS y arquitectura hibrida Express + Vercel.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "news",
+    "portal",
+    "newsdata",
+    "express",
+    "vercel",
+    "aurum-news"
+  ],
+  "author": "Ing. Juancito Pena Vizcaino (@JuancitoDevV)",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
